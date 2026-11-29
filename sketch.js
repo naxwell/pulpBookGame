@@ -451,11 +451,17 @@ function generateNPC(level = 1) {
 
 const cursorText = document.getElementById('cursor-text');
 
-document.addEventListener('mousemove', (e) => {
-  // Offset by 15px right and 15px down from the pointer
-  const x = e.clientX + 15;
-  const y = e.clientY + 15;
-  
-  cursorText.style.transform = `translate(${x}px, ${y}px)`;
-});
+const isDesktop = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+if(isDesktop){
+  document.addEventListener('mousemove', (e) => {
+    // Offset by 15px right and 15px down from the pointer
+    const x = e.clientX + 15;
+    const y = e.clientY + 15;
+    
+    cursorText.style.transform = `translate(${x}px, ${y}px)`;
+  });
+}
+
+
 
