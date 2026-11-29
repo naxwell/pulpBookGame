@@ -101,10 +101,11 @@ game {
   font-style: italic;
   padding-left: 5px;
   padding-right: 5px;
+  
 }
 
 .blank:hover {
-  cursor: help;
+  cursor: pointer;
 }
 
 canvas {
@@ -114,7 +115,7 @@ canvas {
 #footer {
   flex-shrink: 0;
   font-size: 12px;
-  color: #444;
+  color: #018501;
   padding: 10px;
   width: auto;
 }
@@ -130,6 +131,22 @@ canvas {
 
 #ascii{
   color: #00ff00;
+}
+
+#cursor-text {
+  font-family: "VT323", monospace;
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  background: #222;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  z-index: 9999;
+  /* Optional: add a slight delay/smoothing effect */
+  transition: transform 0.08s ease-out; 
 }
 
 @media (max-width: 600px) {
@@ -154,6 +171,8 @@ canvas {
     box-sizing: border-box;
   }
 }
+
+
 
 @media (max-width: 400px) {
   game {

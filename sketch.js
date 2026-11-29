@@ -234,6 +234,7 @@ function renderStage() {
   document.getElementById("monster").style.display = 'none';
   document.getElementById("npc").style.display = 'none';
   document.getElementById("footer").textContent = bookRef[currentRef[stageIndex]];
+  document.getElementById("cursor-text").textContent = bookRef[currentRef[stageIndex]];
   //refPassage.push(bookRef[currentRef[stageIndex]]);
   const g = document.getElementById("g");
   g.innerHTML = renderToHTML(currentText, currentBlanks);
@@ -448,5 +449,13 @@ function generateNPC(level = 1) {
     return formattedText
 }
 
+const cursorText = document.getElementById('cursor-text');
 
+document.addEventListener('mousemove', (e) => {
+  // Offset by 15px right and 15px down from the pointer
+  const x = e.clientX + 15;
+  const y = e.clientY + 15;
+  
+  cursorText.style.transform = `translate(${x}px, ${y}px)`;
+});
 
