@@ -9,6 +9,7 @@ let currentText = "";
 let currentSessionHistory = [];
 let level = []; 
 let currentRef = [];
+let refPassage = [];
 
 const bookRef = {
   0: "Death's Master by Tanith Lee",
@@ -32,15 +33,15 @@ let lockedChoices = {};
 
 // each category and the corresponding color they will be shown in
 const CATEGORY_COLORS = {
-  adjective: "#f5e431",
-  things: "#dc5a6e",
+  adjective: "#ff7700",
+  things: "#ff7700",
   verbed: "#ff7700",
-  verbing: "#f5e431",
-  verb: "#ff4800",
-  place: "#dc9646",
-  groups: "#dc5a6e",
-  groups2: "#dc5a6e",
-  bad_feeling: "#dc5a6e",
+  verbing: "#ff7700",
+  verb: "#ff7700",
+  place: "#ff7700",
+  groups: "#ff7700",
+  groups2: "#ff7700",
+  bad_feeling: "#ff7700",
   deity: "#ae00ff",
   weapon: "#ff7700",
   action1: "#ff7700",
@@ -50,10 +51,11 @@ const CATEGORY_COLORS = {
   action5: "#aef269",
   action6: "#00ff26",
   action7: "#99d457",
-  jewel: "#ae00ff",
-  good: "#e8cc0b",
-  gift: "#ae00ff",
-  name: "#ff7700"
+  jewel: "#ff7700",
+  good: "#ff7700",
+  gift: "#ff7700",
+  name: "#ae00ff",
+  monster: "#ae00ff"
 };
 
 
@@ -61,11 +63,11 @@ function categoryColor(cat) {
   if (CATEGORY_COLORS[cat] !== undefined) {
     return CATEGORY_COLORS[cat];
   } else {
-    return "#deffde";
+    return "#ae00ff";
   }
 }
 
-const LOCKED_COLOR = "#ebfeeb";
+const LOCKED_COLOR = "#ddffde";
 
 // ---- p5 v2: async setup, awaits the JSON before anything renders ----
 async function setup() {
@@ -232,6 +234,7 @@ function renderStage() {
   document.getElementById("monster").style.display = 'none';
   document.getElementById("npc").style.display = 'none';
   document.getElementById("footer").textContent = bookRef[currentRef[stageIndex]];
+  //refPassage.push(bookRef[currentRef[stageIndex]]);
   const g = document.getElementById("g");
   g.innerHTML = renderToHTML(currentText, currentBlanks);
 
@@ -282,6 +285,7 @@ document.getElementById("next").addEventListener("click", () => {
   console.log("Stages:" + narrative.level.length);
   console.log("Last Index: " + stageIndex);
   console.log("Current Index: " + nextIndex);
+  refPassage.push(bookRef[currentRef[stageIndex]]);
   stageIndex = nextIndex;
 
   
@@ -293,6 +297,7 @@ document.getElementById("next").addEventListener("click", () => {
     document.getElementById("p").style.display = 'inline';
     //document.getElementById("monster").innerHTML = JSON.stringify(generateMonster(1), null, 2);
     document.getElementById("m").style.paddingTop = "10px";
+    document.getElementById("footer").textContent = refPassage; 
     if(lockedChoices.monster !== undefined){
       document.getElementById("monster").textContent = generateMonster(3);
       document.getElementById("monster").style.display = 'inline';
