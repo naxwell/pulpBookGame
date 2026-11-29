@@ -8,21 +8,32 @@ let previousBlanks = [];
 let currentText = "";
 let currentSessionHistory = [];
 let level = []; 
+let currentRef = [];
 
-
-//character and monster stuff
-const abilities = ["Monologuing", "ear of the weird gods", "punch of instant regret", "Big Tail"];
-const armor = ["Unarmored", "Leather", "Chainmail", "Plate Mail", "Shield"];
-
+const bookRef = {
+  0: "Death's Master by Tanith Lee",
+  1: "Death's Master by Tanith Lee",
+  2: "Death's Master by Tanith Lee",
+  3: "Things by Ursula K Le Guin",
+  4: "Neveryona by Samuel R Delany", 
+  5: "Semley's Necklace by Ursula K Le Guin",
+  6: "Neveryona by Samuel R Delany",
+  7: "Neveryona by Samuel R Delany",
+  8: "Neveryona by Samuel R Delany",
+  9: "Neveryona by Samuel R Delany",
+  10: "Neveryona by Samuel R Delany",
+  11: "Neveryona by Samuel R Delany",
+  12: "The Word of Unbinding by Ursula K Le Guin"
+}
 
 // sticky categories: once they are chosen, they remain the same for the rest of the run----
-const STICKY_CATEGORIES = ["weapon", "jewel", "deity", "gift", "groups2", "action7", "name", "monster"];
+const STICKY_CATEGORIES = ["deity", "name", "monster", "npc"];
 let lockedChoices = {};
 
 // each category and the corresponding color they will be shown in
 const CATEGORY_COLORS = {
-  adjective: "#9C4408",
-  things: "#b65e23",
+  adjective: "#f5e431",
+  things: "#dc5a6e",
   verbed: "#ff7700",
   verbing: "#f5e431",
   verb: "#ff4800",
@@ -30,7 +41,7 @@ const CATEGORY_COLORS = {
   groups: "#dc5a6e",
   groups2: "#dc5a6e",
   bad_feeling: "#dc5a6e",
-  deity: "#0400ff",
+  deity: "#ae00ff",
   weapon: "#ff7700",
   action1: "#ff7700",
   action2: "#27862d",
@@ -39,9 +50,9 @@ const CATEGORY_COLORS = {
   action5: "#aef269",
   action6: "#00ff26",
   action7: "#99d457",
-  jewel: "#b914de",
+  jewel: "#ae00ff",
   good: "#e8cc0b",
-  gift: "#fc31ff",
+  gift: "#ae00ff",
   name: "#ff7700"
 };
 
@@ -50,11 +61,11 @@ function categoryColor(cat) {
   if (CATEGORY_COLORS[cat] !== undefined) {
     return CATEGORY_COLORS[cat];
   } else {
-    return "#a7a7ad";
+    return "#deffde";
   }
 }
 
-const LOCKED_COLOR = "#a7a7ad";
+const LOCKED_COLOR = "#ebfeeb";
 
 // ---- p5 v2: async setup, awaits the JSON before anything renders ----
 async function setup() {
@@ -64,40 +75,31 @@ async function setup() {
   // when ready it should be loadStage(stageIndex)
   
 
-  for (let i = 0; i < 39; i++) {
+  for (let i = 0; i < 12; i++) {
     bookGen();
     }
   
   narrative.level = level;
   console.log(narrative.level);
-  console.log(lockedChoices.monster);
+  console.log(currentRef);
+  console.log(bookRef[currentRef[0]]);
   loadStage(stageIndex);
 }
 
+
+
 function bookGen(){
   //Max's weird book inputs and attempts 
-  const bookPassages = narrative.rawBook[Math.floor(Math.random() * narrative.rawBook.length)].split(".");
-  const bookOne = narrative.rawBook[Math.floor(Math.random() * narrative.rawBook.length)].split(".");
-  //const bookTwo = narrative.rawBook[Math.floor(Math.random() * narrative.rawBook.length)].split(".");
-  //const bookThree = narrative.rawBook[Math.floor(Math.random() * narrative.rawBook.length)].split(".");
+  const bookNumber = Math.floor(Math.random() * narrative.rawBook.length);
+  currentRef.push(bookNumber);
+  const bookPassages = narrative.rawBook[bookNumber].split(".");
+  const bookOne = narrative.rawBook[bookNumber].split(".");
   const passageOne = bookOne[Math.floor(Math.random() * bookOne.length)]
   //const passageTwo = bookTwo[Math.floor(Math.random() * bookTwo.length)]
   //const passageThree = bookThree[Math.floor(Math.random() * bookThree.length)]
-  // if(bookTwo == bookOne){
-  //   bookTwo = narrative.rawBook[Math.floor(Math.random() * narrative.rawBook.length)].split(".");
-  // } 
-
-  // if(bookThree == bookTwo || bookThree == bookTwo){
-  //   bookThree = narrative.rawBook[Math.floor(Math.random() * narrative.rawBook.length)].split(".");
-  // }
-
-
   //level.push(`${passageOne} <br /> ${passageTwo} <br /> ${passageThree}!`);
   level.push(`${passageOne}`);
-
 }
-
-
 
 
 // parses each character of the "stage" string, finds the curly bracket, returns the contents of the curly bracket & that words position in the string and also returns the "cleaned" string with the blanks (content of curly braces) removed
@@ -228,6 +230,8 @@ function renderToHTML(text, blanks) {
 function renderStage() {
   document.getElementById("p").style.display = 'none';
   document.getElementById("monster").style.display = 'none';
+  document.getElementById("npc").style.display = 'none';
+  document.getElementById("footer").textContent = bookRef[currentRef[stageIndex]];
   const g = document.getElementById("g");
   g.innerHTML = renderToHTML(currentText, currentBlanks);
 
@@ -235,6 +239,7 @@ function renderStage() {
 
 function loadStage(index) {
   const template = narrative.level[index];
+  console.log(bookRef[currentRef[stageIndex]]);
   const result = generateFromTemplate(template, narrative.words);
   currentText = result.text;
   currentBlanks = result.blanks;
@@ -291,7 +296,10 @@ document.getElementById("next").addEventListener("click", () => {
     if(lockedChoices.monster !== undefined){
       document.getElementById("monster").textContent = generateMonster(3);
       document.getElementById("monster").style.display = 'inline';
-      
+    }
+    if(lockedChoices.npc !== undefined){
+      document.getElementById("npc").textContent = generateNPC(1);
+      document.getElementById("npc").style.display = 'inline';
     }
    
     stageIndex++;
@@ -345,11 +353,11 @@ const STAGE_TRANSITIONS = {
   },
 
   6: (blanks, locked) => {
-    return narrative.stages.length;
+    return narrative.level.length;
   },
 
   7: (blanks, locked) => {
-    return narrative.stages.length;
+    return narrative.level.length;
   }
 
 };
@@ -422,15 +430,15 @@ function generateNPC(level = 1) {
   const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
   
   const npc ={
-    name: lockedChoices.monster,
+    name: lockedChoices.npc,
     HD: level,
     Armor: pick(narrative.stats.armor),
-    attack: pick(narrative.stats.monsterAttack),
-    ability: pick(narrative.stats.abilities)
+    Trait: pick(narrative.stats.trait),
+    Motivation: pick(narrative.stats.motivation)
     }
 
     //const formattedText = "Name" + Object.entries(monster).map(([key, value]) => `${key}: ${value}`).join("<br>");
-    const formattedText = npc.name + "\nHD: " + npc.HD + "\nArmor: as " + npc.Armor + "\nAttack: " + npc.attack +"\nAbility: " + npc.ability;
+    const formattedText = npc.name + "\nHD: " + npc.HD + "\nArmor: as " + npc.Armor + "\nTrait: " + npc.Trait +"\nMotivation: " + npc.Motivation;
 
     return formattedText
 }

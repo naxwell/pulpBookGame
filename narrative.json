@@ -24,53 +24,12 @@
     "name" : ["Ouef", "Neptune", "Mars"],
     "colour": ["magenta", "wine", "blood", "pale orange", "aqua", "garnet", "rose", "caramel", "apricot", "gold", "emerald", "cyan", "teal", "ice", "lavender", "violet", "gunmetal"],
     "monster": ["Gorgon", "Beholder", "Hag","Beast", "Eater"],
-    "placeN": ["Pyjje"],
-    "person": ["Ash", "Aud"]
+    "placeN": ["Pyjje", "Bellona"],
+    "npc": ["Ash", "Aud", "Iv"]
     
   },
 
-  "stages": [
-    "lush green, {things} shines through<br />{groups2} arms clatter<br /> u draw ur {adjective} {weapon}",
-    "Hestia's {good} felt<br />{things} only in name<br /> who/what are u?",
-    "from the {place}, they emerge <br />{groups} we had left behind<br />{verbed}, as u {action1}",
-    "easy, u mend<br />{things} approaching, calm<br />new {groups2} bear gifts",
-    "{weapon}s {verbing}<br />a {jewel} falls<br />b4 thought, u {action2}",
-    "{verbing} death comes<br />lamenting {adjective} spirit",
-    "in open palm, a {jewel}<br />u accept {action3}.<br />seeing {place} across time",
-    "Hestia revealed<br />{adjective} gods, no more important than u",
-    "sands of time {verb}<br />green, 2 red, white & back<br />Hestia remains, so do u",
-    "guarding those 2 come<br />guiding {groups2} who need {deity} 2",
-    "mortal weapons litter {place}<br />urs {verbed} with u for eons",
-    "guarding {adjective} Hestia <br />from {groups}, wishing 2 strike",
-    "thoughts of {things}<br />{verbing}, thoughts of<br />{action4}",
-    "{verbing} days in seconds<br />forgetting Hestia's embrace<br /> {adjective} end, forgotten",
-    "{adjective} divination<br />oh, {groups2} {adjective} {things}<br />hidden in Hestia's shadow",
-    "{things} for {things}<br />mortal u {verb}, ur kin<br /> in Hestia's arms",
-    "laying down {adjective} aggressions<br />{verbing} {groups} heal<br />welcome arms, sharing wares",
-    "items, useful & sentimental<br />much needed provisions<br /> a {gift} catching ur eye",
-    "step by step, {adjective} into the past<br />only alongside nothingness<br />loneliness{action5}",
-    "rest at ease<br />no one to {verb}<br />fin, absent Hestia",
-    "a sense of {bad_feeling}, a<br />low rumble, u</br >smiling, as {groups2} survive ahead",
-    "silence swings back with sharpness<br />heed, {place} aheads<br />u {action6}",
-    "a sense of {bad_feeling}, a<br />low rumble, {groups2}</br >smiling & laughing, tears {verbing}",
-    "battling through {things}<br />that have since disappeared,<br />as u {verb} ahead",
-    "{weapon} on final breath<br />through {things}, u search<br />for {things}, thru ur fall",
-    "tales of {adjective} {groups2}<br />spreads, searching, {verbing} for<br />Hestia, through infinite skies",
-    "{gift} used<br />{deity}'s fortune, shines. A trusty<br/>friend, {adjective} new, again",
-    "shepherd leading u thru {verbed}<br /> from your {weapon}s glow",
-    "Hestia meets u where<br />moon touches sea, {good}<br />finally, relief for ur sorrows",
-    "Leaves crunch, familiar smells, {verbing}<br />Hestia waiting as u come home",
-    "{things} falter while u walk<br /> eons passing like {adjective} days",
-    "metal clashes sing<br />conquests heard thru myth<br />legends, {verbing} death, u {action7}",
-    "conquests heard as myth<br />wrung dry, {verbing} death, u fall<br />finally, relief for ur sorrows",
-    "grass & dirt to rocks & moss<br />and u {action7}",
-    "enter {adjective} oceans whilst<br />you wade, looking for {place}<br />u'll never find",
-    "cold blue glow, {verbing} frost<br />a {gift} burns, thawing your path<br />Hestia by your side all along",
-    "cold blue glow, {verbing} frost<br />numb, {deity} lost<br />finally, Hestia says goodbye",
-    "deep sanguine red<br />seas soaked by ur {weapon}<br />finally, Hestia says goodbye",
-    "{adjective} energy conjured<br />surges break your {weapon}<br />{gift} used"
-  ],
-
+  
  "rawBook":[
 "{name}, the {monster} queen of {place}, stood at her window and watched {deity} walking about in the city. {deity} wore her yellow robe, for the sickness was a {adjective} fever, yellow as the dust that swirled up from the plains and cloaked the city of {place} and choked it, {adjective} as the {adjective} mud to which the wide river of {place} had turned. And {name}, powerless and angry, said within herself to the {deity}: “What must I do to be rid of you?” and the dimly seen {adjective} woman bared her teeth and grimaced as if she answered: “You know, but cannot do it.” And then the {adjective} storm folded her away and {name} slammed the window-shutters closed",
 "{deity}, a girl, a maiden, had woken in the hour before dawn. She had raised herself to observe the {adjective} {adjective} face of her lover. She had traced with her tongues tip the lids of his eyes, where the lashes lay among their shadows, {adjective} and long as if a {things} had drawn them there. Her joy and her delight in him had become so {adjective} as she gazed that she no longer needed him to share {things} with her. She had gone away among the trees to revel in her joy alone",
@@ -79,7 +38,7 @@
 "{name} first thought was: Its happening too fast. The {adjective} roofs descended in a paling V, vertex blurred with {things}. He stared, waiting for an eruption of {adjective} fires. But no; the arch of visible {place}, though modeled and mottled with billows, was deep {colour}, except the lowest quarter, gone {colour}",
 "She called aloud to them. Though they had not seemed to see her, now in a moment they were all around her. They kept a distance from her {monster}; he had stopped purring, and his fur rose a little under {name}’s hand. She took up the reins, glad of his protection but afraid of the nervous ferocity he might display. The strange folk stood silent, staring, their thick bare feet planted in the sand. There was no mistaking them: they were the height of the {deity} and in all else a shadow, a black image of those laughing people. Naked, squat, stiff, with lank hair and grey-white skins, dampish-looking like the skins of grubs; eyes like rocks",
 "This is how, after seven nights’ unchanging stars, eclipsed only by passing clouds or moon glare, {name} came to be standing on a roadway atop a hill one dark dawn, looking down at port {place}",
-"{name} hurried on. She had no notion what the {person} might mean, but the thought of any similarity, known or unknown, with the little murderess made {name} as frightened as she ever wanted to be. Terror was only a step away. A balcony, its heavy newels carved into {monster}, snakes, bulls, and birds, ran along two walls of the court. Off this balcony were the rooms. {name} had left the plank door to her own wide open when, that morning, she’d gone down to wander the garden. It still stood gaping",
+"{name} hurried on. She had no notion what the {npc} might mean, but the thought of any similarity, known or unknown, with the little murderess made {name} as frightened as she ever wanted to be. Terror was only a step away. A balcony, its heavy newels carved into {monster}, snakes, bulls, and birds, ran along two walls of the court. Off this balcony were the rooms. {name} had left the plank door to her own wide open when, that morning, she’d gone down to wander the garden. It still stood gaping",
 "The sound was sharp, astonishing, unsettling, a single syllable of laughter, for which {name} realized there was no written sign. She looked at the earl, who’d uttered it. Such a laugh was clearly the extension of that {adjective} smile. ‘We are, I’m afraid, all of us, very nervously proceeding in a way that tries to allow the possibility that you are, indeed, a spy, while we take you at your word that, indeed, you are not, Let me confess it: such duplicity even informed my initial invitation",
 "The earth rumbled; the water raged. {verbed} and weed-streaked, it still gleamed, so much of it as had washed free of mud and refuse. Whatever desires she’d pushed away to give it up surged back, like foam, like {things}. She didn’t want to take any—only to see it from closer…only perhaps a few coins",
 "The head slid. Some half-standing wall fell before the huge muzzle rose. Black puddles in pits of crumpled foil, the eyes, now one, now the other, lowered slow, brazen lids and lifted them. Hovering above the columns, above the smashed cistern, above {name}, the long, {adjective} lip, clotted with gems, lifted from teeth not gold but stained bone, some whole, some split, all hiked in coral gum",
@@ -95,6 +54,7 @@
     "monsterAttack": ["Swift", "Strong", "Heavy", "Burning", "Blinding", "Unsettling"],
     "abilities": ["Monologuing", "ear of the weird gods", "punch of instant regret", "Big Tail"],
     "armor": ["Unarmored", "Leather", "Chainmail", "Plate Mail", "Shield"],
-    "trait": ["antsy", "always cold", "snarky", "oversharer", "always singing dialogue"]
+    "trait": ["antsy", "always cold", "snarky", "oversharer", "always singing dialogue", "grating", "punchable", "blurry"],
+    "motivation": ["debt to an old god", "the chase", "epic romance", "justice", "fasle promises"]
   }
 }
