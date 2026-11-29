@@ -299,6 +299,7 @@ document.getElementById("next").addEventListener("click", () => {
     //document.getElementById("monster").innerHTML = JSON.stringify(generateMonster(1), null, 2);
     document.getElementById("m").style.paddingTop = "10px";
     document.getElementById("footer").textContent = refPassage; 
+    document.getElementById("cursor-text").style.display =  'none';
     if(lockedChoices.monster !== undefined){
       document.getElementById("monster").textContent = generateMonster(3);
       document.getElementById("monster").style.display = 'inline';
