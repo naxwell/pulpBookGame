@@ -233,7 +233,7 @@ function renderStage() {
   document.getElementById("p").style.display = 'none';
   document.getElementById("monster").style.display = 'none';
   document.getElementById("npc").style.display = 'none';
-  document.getElementById("footer").textContent = bookRef[currentRef[stageIndex]];
+  //document.getElementById("footer").textContent = bookRef[currentRef[stageIndex]];
   document.getElementById("cursor-text").textContent = bookRef[currentRef[stageIndex]];
   //refPassage.push(bookRef[currentRef[stageIndex]]);
   const g = document.getElementById("g");

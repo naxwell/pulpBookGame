@@ -21,7 +21,7 @@
     "action7" : ["continue", "rest"],
     "jewel" : ["amulet", "necklace", "ring", "earring", "bracelet", "locket", "medallion", "pendant"],
     "gift" : ["ball of fire", "+1 mending kit", "nothing", "pocket knife", "tiny marble"],
-    "name" : ["Ouef", "Neptune", "Mars"],
+    "name" : ["Ouef", "Neptune", "Mars", "Mimis", "Leroy", "Zoe", "Tilde", "Max", "Savia", "Frank"],
     "colour": ["magenta", "wine", "blood", "pale orange", "aqua", "garnet", "rose", "caramel", "apricot", "gold", "emerald", "cyan", "teal", "ice", "lavender", "violet", "gunmetal"],
     "monster": ["Gorgon", "Beholder", "Hag","Beast", "Eater"],
     "placeN": ["Pyjje", "Bellona"],
